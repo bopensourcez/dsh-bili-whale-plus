@@ -1,0 +1,30 @@
+{
+  "name": "@local/whale-comments",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "鲸鱼侧边栏：看账号状态、评论可见性和反馈，开关自动刷片与评论。",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}

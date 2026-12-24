@@ -1,0 +1,4 @@
+# 鲸鱼侧边栏（规则在 dsh-bili-whale，这里负责显示和开关）
+- insert:
+    - id: whale-comments
+      name: '@local/whale-comments'
